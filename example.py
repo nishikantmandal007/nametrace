@@ -25,7 +25,7 @@ from nametrace import NameTracer
 def main():
     """Demonstrate the name prediction API."""
     
-    # Initialize the tracer (will auto-detect GPU/CPU)
+    # Initialize the tracer (pure NumPy, no GPU or PyTorch needed)
     print("Initializing NameTracer...")
     tracer = NameTracer()
     
